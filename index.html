@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>People AI Real Estate Advisory – Yamuna & Noida Growth Report 2025-26</title>
+    <meta name="description" content="Exclusive AI-powered real estate intelligence for Noida, YEIDA & Yamuna Expressway. Expert analysis by People AI Real Estate Advisory.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (for WhatsApp / social sharing) -->
+    <meta property="og:title" content="People AI Real Estate Advisory – Noida & YEIDA Growth Report">
+    <meta property="og:description" content="AI-powered real estate intelligence: YEIDA plots +536%, Jewar Airport impact, sector-by-sector price forecasts.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+    <!-- Security Layer -->
+    <script>
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        document.onkeydown = function(e) {
+            if(e.keyCode==123) return false;
+            if(e.ctrlKey&&e.shiftKey&&(e.keyCode==73||e.keyCode==74||e.keyCode==67)) return false;
+            if(e.ctrlKey&&(e.keyCode==85||e.keyCode==83)) return false;
+        };
+        document.addEventListener('dragstart', e => e.preventDefault());
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,500&display=swap');
+
+        /* ─── CSS Variables ─── */
+        :root {
+            --bg:          #06070f;
+            --card:        rgba(10,12,22,0.92);
+            --border:      rgba(195,160,70,0.14);
+            --gold:        #c9a84c;
+            --cyan:        #4f8ef7;
+            --purple:      #7c65c4;
+            --green:       #10b981;
+            --orange:      #d97706;
+            --pink:        #c06070;
+            --red:         #dc2626;
+            --white:       #f5f0e8;
+            --muted:       #8a8070;
+            --radius:      16px;
+            --nav-h:       64px;
+        }
+
+        /* ─── Reset & Base ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--white);
+            -webkit-user-select: none;
+            user-select: none;
+            overflow-x: hidden;
+        }
+        body::after {
+            content: '';
+            position: fixed; inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E");
+            background-size: 200px 200px;
+            pointer-events: none; z-index: 0; opacity: 0.4;
+        }
+        main, nav { position: relative; z-index: 1; }
+
+        /* ─── Ambient glows ─── */
+        body::before {
+            content: '';
+            position: fixed; top: -220px; right: -180px;
+            width: 700px; height: 700px;
+            background: radial-gradient(circle, rgba(195,160,70,0.06) 0%, transparent 65%);
+            pointer-events: none; z-index: 0;
+        }
+        /* secondary bottom-left cool glow (very subtle) */
+        .glow-bl {
+            position: fixed; bottom: -200px; left: -150px;
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(79,142,247,0.04) 0%, transparent 65%);
+            pointer-events: none; z-index: 0;
+        }
+
+        /* ─── Sticky Nav ─── */
+        .nav {
+            position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+            height: var(--nav-h);
+            background: rgba(6,7,15,0.95);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(195,160,70,0.18);
+            display: flex; align-items: center;
+            padding: 0 20px;
+            gap: 12px;
+        }
+        .nav-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(14px, 3.5vw, 20px);
+            color: var(--gold);
+            font-weight: 700;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .nav-links {
+            display: flex; gap: 6px; flex-wrap: nowrap;
+            overflow-x: auto; scrollbar-width: none;
+            -ms-overflow-style: none; flex: 1;
+        }
+        .nav-links::-webkit-scrollbar { display: none; }
+        .nav-link {
+            text-decoration: none; color: var(--muted);
+            font-size: 12px; font-weight: 600;
+            letter-spacing: 0.5px;
+            padding: 6px 12px; border-radius: 20px;
+            border: 1px solid transparent;
+            transition: all 0.25s; white-space: nowrap;
+            background: none; cursor: pointer;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--white);
+            border-color: var(--gold);
+            background: rgba(195,160,70,0.1);
+        }
+        .nav-cta {
+            background: linear-gradient(135deg, var(--gold), #c9a040);
+            color: #000 !important;
+            font-weight: 800 !important;
+            border: none !important;
+            flex-shrink: 0;
+        }
+        .nav-cta:hover { transform: scale(1.04); }
+
+        /* ─── Main layout ─── */
+        main {
+            padding-top: calc(var(--nav-h) + 20px);
+            max-width: 1300px;
+            margin: 0 auto;
+            padding-left: 16px;
+            padding-right: 16px;
+            padding-bottom: 60px;
+        }
+
+        /* ─── Section spacer ─── */
+        section { margin-bottom: 50px; }
+
+        /* ─── Section heading ─── */
+        .s-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(17px, 4vw, 22px);
+            font-weight: 700;
+            font-style: italic;
+            margin-bottom: 22px;
+            display: flex; align-items: center; gap: 12px;
+            color: var(--white);
+        }
+        .s-dot {
+            width: 10px; height: 10px; border-radius: 50%;
+            flex-shrink: 0;
+            box-shadow: 0 0 10px currentColor;
+        }
+        .dot-cyan   { background: var(--cyan);   color: var(--cyan); }
+        .dot-gold   { background: var(--gold);   color: var(--gold); }
+        .dot-purple { background: var(--purple); color: var(--purple); }
+        .dot-green  { background: var(--green);  color: var(--green); }
+        .dot-orange { background: var(--orange); color: var(--orange); }
+        .dot-pink   { background: var(--pink);   color: var(--pink); }
+
+        /* ─── Glass Card ─── */
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            backdrop-filter: blur(14px);
+            padding: 24px;
+            transition: border-color 0.3s, transform 0.3s;
+        }
+        .card:hover { border-color: rgba(195,160,70,0.28); transform: translateY(-3px); box-shadow: 0 8px 32px rgba(195,160,70,0.06); }
+
+        /* ─── Hero Header ─── */
+        .hero {
+            background: linear-gradient(135deg, rgba(14,14,24,0.97), rgba(8,8,18,0.99));
+            border: 1px solid var(--gold);
+            border-radius: var(--radius);
+            padding: clamp(20px, 5vw, 40px);
+            margin-bottom: 40px;
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute; top: 0; left: -120%;
+            width: 60%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(195,160,70,0.10), transparent);
+            animation: sweep 5s infinite linear;
+        }
+        @keyframes sweep { 100% { left: 200%; } }
+        .hero-inner {
+            display: flex; flex-wrap: wrap;
+            justify-content: space-between; align-items: flex-start; gap: 20px;
+        }
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(22px, 5vw, 38px);
+            font-weight: 700;
+            color: var(--gold);
+        }
+        .brand-sub {
+            font-size: 11px; color: var(--muted);
+            text-transform: uppercase; letter-spacing: 3px; margin-top: 4px;
+        }
+        .brand-tag {
+            display: inline-flex; align-items: center; gap: 6px;
+            background: rgba(195,160,70,0.08); color: var(--gold);
+            border: 1px solid rgba(195,160,70,0.25);
+            border-radius: 20px; padding: 5px 14px;
+            font-size: 11px; font-weight: 700;
+            letter-spacing: 1px; text-transform: uppercase; margin-top: 10px;
+        }
+        .pulse { animation: pulse 2s infinite; }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        .hero-contact {
+            text-align: right; font-size: 13px; color: var(--muted); line-height: 1.8;
+        }
+        .hero-contact a { color: var(--gold); font-weight: 600; text-decoration: none; }
+        .hero-contact a:hover { text-decoration: underline; }
+
+        /* ─── Insight Panel ─── */
+        .insight-panel {
+            border-left: 4px solid var(--gold);
+        }
+        .insight-panel h2 {
+            font-size: clamp(18px, 4vw, 26px);
+            font-weight: 700;
+            margin-bottom: 14px;
+            background: linear-gradient(90deg, var(--white), var(--gold));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .insight-panel p { color: var(--muted); line-height: 1.85; font-size: 15px; }
+        .insight-panel strong { color: var(--white); }
+
+        /* ─── Signal Grid ─── */
+        .signal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 18px;
+        }
+        .signal-card {
+            border-radius: var(--radius);
+            padding: 22px;
+            border: 1px solid var(--border);
+            background: linear-gradient(160deg, rgba(14,15,24,0.95), rgba(10,11,20,0.98));
+            position: relative; overflow: hidden;
+            transition: all 0.3s;
+        }
+        .signal-card:hover { transform: translateY(-5px); border-color: rgba(195,160,70,0.22); box-shadow: 0 8px 24px rgba(195,160,70,0.06); }
+        .signal-card::after {
+            content: ''; position: absolute; top: 0; left: 0;
+            width: 100%; height: 3px;
+        }
+        .sig-buy::after   { background: var(--green);  box-shadow: 0 0 12px var(--green); }
+        .sig-hold::after  { background: var(--gold);   box-shadow: 0 0 12px var(--gold); }
+        .sig-pivot::after { background: var(--orange); box-shadow: 0 0 12px var(--orange); }
+        .sig-watch::after { background: var(--purple); box-shadow: 0 0 12px var(--purple); }
+
+        .sig-badge {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 5px 12px; border-radius: 6px;
+            font-size: 11px; font-weight: 800;
+            letter-spacing: 1.5px; text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+        .sig-buy   .sig-badge { background: rgba(16,185,129,0.09); color: var(--green); border: 1px solid rgba(16,185,129,0.25); }
+        .sig-hold  .sig-badge { background: rgba(195,160,70,0.09); color: var(--gold); border: 1px solid rgba(195,160,70,0.28); }
+        .sig-pivot .sig-badge { background: rgba(217,119,6,0.09); color: var(--orange); border: 1px solid rgba(217,119,6,0.28); }
+        .sig-watch .sig-badge { background: rgba(124,101,196,0.09); color: var(--purple); border: 1px solid rgba(124,101,196,0.28); }
+
+        .signal-card h4 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+        .signal-card p  { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+        /* ─── KPI Grid ─── */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 16px;
+        }
+        .kpi-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 22px 16px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        .kpi-card:hover { transform: translateY(-4px); border-color: rgba(195,160,70,0.3); box-shadow: 0 8px 24px rgba(195,160,70,0.07); }
+        .kpi-val {
+            font-size: clamp(26px, 6vw, 40px);
+            font-weight: 800; margin: 8px 0;
+            line-height: 1.1;
+        }
+        .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+        .kpi-sub   { font-size: 11px; font-weight: 600; margin-top: 4px; }
+
+        .grad-cyan   { background: linear-gradient(135deg, var(--cyan), #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .grad-gold   { background: linear-gradient(135deg, var(--gold), #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .grad-pink   { background: linear-gradient(135deg, var(--pink), #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .grad-green  { background: linear-gradient(135deg, var(--green), #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .grad-purple { background: linear-gradient(135deg, var(--purple), #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .grad-orange { background: linear-gradient(135deg, var(--orange), #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        /* ─── Chart Grids ─── */
+        .chart-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .chart-title {
+            font-size: 15px; font-weight: 700; margin-bottom: 18px;
+            display: flex; align-items: center; gap: 10px;
+        }
+        .chart-dot {
+            width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0;
+            box-shadow: 0 0 10px currentColor;
+        }
+        canvas { max-width: 100%; }
+
+        /* ─── Price Table ─── */
+        .price-table {
+            width: 100%; border-collapse: collapse;
+            font-size: 13px;
+        }
+        .price-table thead th {
+            background: rgba(195,160,70,0.06);
+            padding: 12px 14px; text-align: left;
+            font-size: 11px; text-transform: uppercase;
+            letter-spacing: 1px; color: var(--muted);
+            border-bottom: 1px solid var(--border);
+        }
+        .price-table tbody tr {
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+            transition: background 0.2s;
+        }
+        .price-table tbody tr:hover { background: rgba(195,160,70,0.04); }
+        .price-table tbody td { padding: 12px 14px; color: var(--white); }
+        .table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid rgba(195,160,70,0.15); }
+        .badge-up   { background: rgba(16,185,129,0.1); color: var(--green); padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; border: 1px solid rgba(16,185,129,0.2); }
+        .badge-mid  { background: rgba(195,160,70,0.1); color: var(--gold); padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; border: 1px solid rgba(195,160,70,0.2); }
+
+        /* ─── Timeline ─── */
+        .timeline { position: relative; padding-left: 30px; }
+        .timeline::before {
+            content: ''; position: absolute;
+            left: 9px; top: 0; bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, var(--gold), rgba(195,160,70,0.4), transparent);
+        }
+        .tl-item { position: relative; margin-bottom: 28px; }
+        .tl-dot {
+            position: absolute; left: -26px; top: 4px;
+            width: 14px; height: 14px; border-radius: 50%;
+            border: 2px solid;
+            background: var(--bg);
+        }
+        .tl-dot.past   { border-color: var(--green); box-shadow: 0 0 8px var(--green); background: rgba(16,185,129,0.25); }
+        .tl-dot.now    { border-color: var(--gold); box-shadow: 0 0 12px var(--gold); background: rgba(195,160,70,0.3); animation: pulse 1.5s infinite; }
+        .tl-dot.future { border-color: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
+        .tl-date { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+        .tl-title { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+        .tl-desc  { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+        /* ─── Investment Calculator ─── */
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+        .calc-label { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; display: block; }
+        .calc-input {
+            width: 100%;
+            background: rgba(195,160,70,0.06);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            font-size: 18px; font-weight: 700;
+            padding: 14px 16px;
+            outline: none;
+            -webkit-user-select: auto; user-select: auto;
+            transition: border-color 0.2s;
+        }
+        .calc-input:focus { border-color: var(--gold); }
+        .calc-select {
+            width: 100%;
+            background: rgba(195,160,70,0.06);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            font-size: 16px; font-weight: 600;
+            padding: 14px 16px;
+            outline: none; cursor: pointer;
+            appearance: none;
+        }
+        .calc-select option { background: #1a1c24; }
+        .calc-result-box {
+            background: linear-gradient(135deg, rgba(195,160,70,0.08), rgba(124,101,196,0.05));
+            border: 1px solid rgba(195,160,70,0.2);
+            border-radius: 14px; padding: 24px;
+        }
+        .calc-result-val {
+            font-size: clamp(32px, 8vw, 52px);
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--gold), var(--white));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .calc-result-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .calc-btn {
+            margin-top: 20px; width: 100%;
+            background: linear-gradient(135deg, var(--gold), #a07830);
+            border: none; border-radius: 12px;
+            color: #fff; font-family: 'Inter', sans-serif;
+            font-size: 15px; font-weight: 800;
+            padding: 16px; cursor: pointer;
+            letter-spacing: 1px; transition: opacity 0.2s, transform 0.2s;
+        }
+        .calc-btn:hover { opacity: 0.9; transform: scale(1.02); }
+
+        /* ─── Contact / Lead Form ─── */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+        .form-group label {
+            display: block; font-size: 12px; color: var(--muted);
+            text-transform: uppercase; letter-spacing: 1px;
+            font-weight: 600; margin-bottom: 8px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            font-size: 14px; font-weight: 500;
+            padding: 13px 16px; outline: none;
+            resize: vertical;
+            -webkit-user-select: auto; user-select: auto;
+            transition: border-color 0.2s;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus { border-color: var(--gold); background: rgba(195,160,70,0.04); }
+        .form-group select option { background: #1a1c24; }
+        .form-submit {
+            background: linear-gradient(135deg, var(--gold), #c9a040);
+            border: none; border-radius: 12px;
+            color: #000; font-family: 'Inter', sans-serif;
+            font-size: 15px; font-weight: 800;
+            padding: 16px 32px; cursor: pointer;
+            letter-spacing: 1px; transition: all 0.2s;
+            width: 100%;
+        }
+        .form-submit:hover { opacity: 0.9; transform: scale(1.02); }
+        .form-note { font-size: 12px; color: var(--muted); margin-top: 12px; text-align: center; }
+        .form-note a { color: var(--gold); text-decoration: none; }
+        .form-success {
+            display: none;
+            background: rgba(16,185,129,0.07);
+            border: 1px solid rgba(16,185,129,0.22);
+            border-radius: 12px; padding: 24px;
+            text-align: center; color: var(--green);
+            font-weight: 700; font-size: 16px;
+        }
+
+        /* ─── FAQ Accordion ─── */
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+        .faq-item:first-child { border-top: 1px solid var(--border); }
+        .faq-q {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 18px 0; cursor: pointer;
+            font-size: 15px; font-weight: 600;
+            transition: color 0.2s;
+        }
+        .faq-q:hover { color: var(--cyan); }
+        .faq-icon { font-size: 20px; color: var(--cyan); transition: transform 0.3s; flex-shrink: 0; }
+        .faq-icon.open { transform: rotate(45deg); }
+        .faq-a {
+            display: none;
+            padding: 0 0 18px 0;
+            font-size: 14px; color: var(--muted); line-height: 1.75;
+        }
+        .faq-a.open { display: block; }
+
+
+        /* ─── Footer ─── */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            margin-top: 60px;
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 2;
+        }
+        .footer .f-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .footer a { color: var(--gold); text-decoration: none; }
+        .footer a:hover { text-decoration: underline; }
+
+        /* ─── Floating WhatsApp Button ─── */
+        .wa-btn {
+            position: fixed; bottom: 24px; right: 20px;
+            width: 58px; height: 58px;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            border-radius: 50%; display: flex;
+            align-items: center; justify-content: center;
+            text-decoration: none; z-index: 999;
+            box-shadow: 0 6px 24px rgba(37,211,102,0.45);
+            transition: transform 0.25s, box-shadow 0.25s;
+            animation: waWiggle 8s infinite;
+        }
+        .wa-btn:hover { transform: scale(1.12); box-shadow: 0 8px 28px rgba(37,211,102,0.6); }
+        @keyframes waWiggle {
+            0%,90%,100% { transform: rotate(0deg) scale(1); }
+            92% { transform: rotate(-12deg) scale(1.08); }
+            94% { transform: rotate(12deg) scale(1.08); }
+            96% { transform: rotate(-8deg) scale(1.05); }
+            98% { transform: rotate(6deg) scale(1.05); }
+        }
+        .wa-btn svg { width: 30px; height: 30px; fill: white; }
+        .wa-tooltip {
+            position: fixed; bottom: 94px; right: 18px;
+            background: #1a1c24; border: 1px solid rgba(37,211,102,0.3);
+            color: var(--white); font-size: 12px; font-weight: 600;
+            padding: 8px 14px; border-radius: 10px;
+            white-space: nowrap; z-index: 998;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+            opacity: 0; pointer-events: none;
+            transition: opacity 0.2s;
+        }
+        .wa-btn:hover + .wa-tooltip { opacity: 1; }
+
+        /* ─── Countdown boxes ─── */
+        .cd-box {
+            background: rgba(195,160,70,0.1);
+            border: 1px solid rgba(195,160,70,0.28);
+            border-radius: 8px; padding: 8px 12px;
+            min-width: 52px; text-align: center;
+        }
+        .cd-num { display: block; font-size: 22px; font-weight: 800; color: var(--gold); line-height: 1.1; }
+        .cd-lbl { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-top: 2px; }
+
+        /* ─── Trust / Why People AI ─── */
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+        .trust-card {
+            background: rgba(15,17,25,0.8);
+            border: 1px solid var(--border);
+            border-radius: 14px; padding: 22px;
+            text-align: center; transition: all 0.3s;
+        }
+        .trust-card:hover { border-color: rgba(195,160,70,0.35); transform: translateY(-4px); box-shadow: 0 8px 24px rgba(195,160,70,0.07); }
+        .trust-icon { font-size: 32px; margin-bottom: 10px; }
+        .trust-val  { font-size: 28px; font-weight: 800; color: var(--gold); margin-bottom: 4px; letter-spacing: -0.5px; }
+        .trust-lbl  { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+        /* ─── Testimonials ─── */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
+        .testi-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px; padding: 24px;
+            position: relative; transition: all 0.3s;
+        }
+        .testi-card:hover { border-color: rgba(195,160,70,0.25); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(195,160,70,0.06); }
+        .testi-card::before {
+            content: '"';
+            position: absolute; top: 16px; left: 20px;
+            font-family: 'Playfair Display', serif;
+            font-size: 60px; color: rgba(195,160,70,0.12);
+            line-height: 1; pointer-events: none;
+        }
+        .testi-text { font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 18px; font-style: italic; padding-top: 10px; }
+        .testi-author { display: flex; align-items: center; gap: 12px; }
+        .testi-avatar {
+            width: 42px; height: 42px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 18px; font-weight: 800; flex-shrink: 0;
+        }
+        .testi-name  { font-size: 14px; font-weight: 700; color: var(--white); }
+        .testi-meta  { font-size: 12px; color: var(--muted); }
+        .testi-return{ display: inline-block; background: rgba(16,185,129,0.09); color: var(--green); border: 1px solid rgba(16,185,129,0.22); border-radius: 20px; padding: 2px 10px; font-size: 11px; font-weight: 700; margin-top: 3px; }
+
+        /* ─── Asset vs YEIDA comparison ─── */
+        .compare-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        .compare-table th {
+            background: rgba(255,255,255,0.04); padding: 12px 14px;
+            text-align: left; font-size: 11px; text-transform: uppercase;
+            letter-spacing: 1px; color: var(--muted);
+            border-bottom: 1px solid var(--border);
+        }
+        .compare-table td { padding: 13px 14px; border-bottom: 1px solid rgba(255,255,255,0.04); }
+        .compare-table tr:last-child td { border-bottom: none; }
+        .compare-table tr:hover td { background: rgba(255,255,255,0.02); }
+        .highlight-row td { background: rgba(195,160,70,0.05); }
+        .highlight-row td:first-child { border-left: 3px solid var(--gold); }
+
+        /* ─── Responsive tweaks ─── */
+        @media (max-width: 480px) {
+            .hero-inner { flex-direction: column; }
+            .hero-contact { text-align: left; }
+            .nav-links { gap: 4px; }
+            main { padding-left: 12px; padding-right: 12px; }
+            .card { padding: 18px; }
+        }
+        @media (max-width: 600px) {
+            .kpi-grid { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ═══════════ STICKY NAV ═══════════ -->
+<div class="glow-bl"></div>
+<nav class="nav">
+    <div class="nav-brand">People AI</div>
+    <div style="width:1px;height:28px;background:rgba(195,160,70,0.25);flex-shrink:0;"></div>
+    <div class="nav-links">
+        <a class="nav-link active" href="#overview">Overview</a>
+        <a class="nav-link" href="#signals">Signals</a>
+        <a class="nav-link" href="#metrics">Metrics</a>
+        <a class="nav-link" href="#charts">Charts</a>
+        <a class="nav-link" href="#timeline">Timeline</a>
+        <a class="nav-link" href="#calculator">Calculator</a>
+        <a class="nav-link nav-cta" href="#contact">Get Advice</a>
+    </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<main>
+<section id="overview">
+    <div class="hero">
+        <div class="hero-inner">
+            <div>
+                <div class="brand-name">People AI</div>
+                <div class="brand-sub">Real Estate Advisory Company</div>
+                <div class="brand-tag"><span class="pulse">●</span> Yamuna &amp; Noida Growth Report 2025–26</div>
+            </div>
+            <div class="hero-contact">
+                Exclusive AI-Powered Market Intelligence<br>
+                📧 <a href="mailto:aipeople11@gmail.com">aipeople11@gmail.com</a><br>
+                📱 <a href="https://wa.me/919990947448?text=Hi%2C%20I%27m%20interested%20in%20the%20Yamuna%20real%20estate%20report" target="_blank">WhatsApp Us</a>&nbsp;&nbsp;
+                <span style="color:var(--muted);">|</span>&nbsp;&nbsp;
+                <a href="#contact">Free Consultation</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── Urgency Banner ── -->
+    <div id="urgencyBanner" style="
+        background: linear-gradient(135deg, rgba(195,160,70,0.10), rgba(217,119,6,0.08));
+        border: 1px solid rgba(195,160,70,0.30);
+        border-radius: 14px; padding: 18px 22px;
+        display: flex; flex-wrap: wrap; align-items: center;
+        gap: 16px; margin-bottom: 22px; position: relative; overflow: hidden;">
+        <div style="position:absolute;top:0;left:-60%;width:50%;height:100%;
+            background:linear-gradient(90deg,transparent,rgba(195,160,70,0.07),transparent);
+            animation:sweep 4s infinite linear;"></div>
+        <div style="font-size:28px; flex-shrink:0;">⏳</div>
+        <div style="flex:1; min-width:200px;">
+            <div style="font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--gold);font-weight:700;margin-bottom:2px;">Window is Closing Fast</div>
+            <div style="font-size:15px;font-weight:600;color:var(--white);">Jewar Airport commercial operations expected in <span style="color:var(--orange);">2026</span>. Historically, land prices spike <strong style="color:var(--white);">20–35%</strong> within 12 months of airport launch. Pre-airport pricing ends soon.</div>
+        </div>
+        <div style="text-align:center; flex-shrink:0;">
+            <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Time to Airport Launch</div>
+            <div id="countdown" style="
+                display:flex; gap:8px; justify-content:center;">
+                <div class="cd-box"><span class="cd-num" id="cd-days">--</span><span class="cd-lbl">Days</span></div>
+                <div class="cd-box"><span class="cd-num" id="cd-hrs">--</span><span class="cd-lbl">Hrs</span></div>
+                <div class="cd-box"><span class="cd-num" id="cd-min">--</span><span class="cd-lbl">Min</span></div>
+            </div>
+        </div>
+        <a href="#contact" style="
+            background:linear-gradient(135deg,var(--gold),#9a7828);
+            color:#fff; text-decoration:none; font-weight:800; font-size:13px;
+            padding:12px 20px; border-radius:10px; white-space:nowrap;
+            letter-spacing:0.5px; flex-shrink:0; transition:opacity 0.2s;">
+            Book Free Call →
+        </a>
+    </div>
+
+    <!-- Strategic Narrative -->
+    <div class="card insight-panel">
+        <h2>The Yamuna Renaissance: Noida &amp; YEIDA 2024–2026</h2>
+        <p>
+            The epicenter of NCR wealth creation has <strong>decisively shifted to the Yamuna Expressway corridor</strong>.
+            Three mega-catalysts — the <strong>Jewar International Airport</strong> (Phase 1: 2025–26), the
+            <strong>India International Film City</strong>, and <strong>40+ Data Center parks</strong> — are triggering a
+            structural transformation. YEIDA land parcels have delivered <strong>+536% returns since 2020</strong>,
+            outperforming high-rise apartments by over 3× in the same period.
+            <br><br>
+            Greater Noida West (Noida Extension) has matured into a <strong>high-volume, end-user market</strong>
+            with stable 6–8% rental yields but moderate capital appreciation. For strategic investors,
+            <strong>Sector 150 luxury</strong> and <strong>YEIDA commercial plots</strong> present the most compelling
+            risk-adjusted returns looking out to 2028.
+        </p>
+    </div>
+</section>
+
+<!-- ═══════════ INVESTOR SIGNALS ═══════════ -->
+<section id="signals">
+    <div class="s-title"><span class="s-dot dot-green"></span>Exclusive Investor Signals — YEIDA &amp; Noida Micro-Markets</div>
+    <div class="signal-grid">
+        <div class="signal-card sig-buy">
+            <div class="sig-badge">⬤ Strong Buy</div>
+            <h4>Commercial &amp; Retail Spaces</h4>
+            <p>Noida-Greater Noida Expressway &amp; Sector 150. Corporate relocations driven by the airport will push commercial yields above 10%. Institutional demand is surging.</p>
+        </div>
+        <div class="signal-card sig-buy">
+            <div class="sig-badge">⬤ Strong Buy</div>
+            <h4>YEIDA Sector 29–34 Plots</h4>
+            <p>Within 5 km of Jewar Airport. Film City adjacency premium building rapidly. Buy pre-completion; price discovery post-flight-ops will be sharp and swift.</p>
+        </div>
+        <div class="signal-card sig-hold">
+            <div class="sig-badge">■ Hold</div>
+            <h4>YEIDA Residential Plots (Existing)</h4>
+            <p>Post the 500%+ appreciation phase — do not exit yet. Hold for 6–12 months post Jewar's first commercial flight for peak price discovery.</p>
+        </div>
+        <div class="signal-card sig-pivot">
+            <div class="sig-badge">▲ Strategic Pivot</div>
+            <h4>Noida Extension Apartments</h4>
+            <p>Mature volume market. Sellers: price accurately. Investors: redirect fresh capital to YEIDA corridors for superior CAGR.</p>
+        </div>
+        <div class="signal-card sig-watch">
+            <div class="sig-badge">◆ Watch</div>
+            <h4>Sector 150 Luxury Launches</h4>
+            <p>₹14,000–₹18,000/sqft launches incoming. Luxury end-users will find value; investors should compare carefully against YEIDA plot CAGR projections.</p>
+        </div>
+        <div class="signal-card sig-buy">
+            <div class="sig-badge">⬤ Strong Buy</div>
+            <h4>Industrial / Logistics Land</h4>
+            <p>YEIDA industrial sectors (11–17) adjacent to the upcoming Logistics Hub. Airport-led import-export activity to drive massive leasing demand from 2026.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ KPI METRICS ═══════════ -->
+<section id="metrics">
+    <div class="s-title"><span class="s-dot dot-cyan"></span>Key Market Metrics — 2025</div>
+    <div class="kpi-grid">
+        <div class="kpi-card">
+            <div class="kpi-label">YEIDA Plots Since 2020</div>
+            <div class="kpi-val grad-cyan">+536%</div>
+            <div class="kpi-sub" style="color:var(--cyan);">Capital Appreciation</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">Sector 150 Launch Price</div>
+            <div class="kpi-val grad-gold">₹14k</div>
+            <div class="kpi-sub" style="color:var(--gold);">Per Sq. Ft.</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">Commercial Yield</div>
+            <div class="kpi-val grad-pink">8.5%</div>
+            <div class="kpi-sub" style="color:var(--pink);">Avg. Rental / Yr.</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">Jewar Airport Phase 1</div>
+            <div class="kpi-val grad-green">2026</div>
+            <div class="kpi-sub" style="color:var(--green);">Commercial Ops.</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">Film City Area</div>
+            <div class="kpi-val grad-purple">1,000<span style="font-size:16px;">ac</span></div>
+            <div class="kpi-sub" style="color:var(--purple);">Total Land Area</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">Jewar Capacity (Phase 1)</div>
+            <div class="kpi-val grad-orange">1.2<span style="font-size:16px;">Cr</span></div>
+            <div class="kpi-sub" style="color:var(--orange);">Passengers / Yr.</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">YEIDA Proj. CAGR (24M)</div>
+            <div class="kpi-val grad-cyan">28%</div>
+            <div class="kpi-sub" style="color:var(--cyan);">Plots Segment</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">Data Centers (Planned)</div>
+            <div class="kpi-val grad-gold">40+</div>
+            <div class="kpi-sub" style="color:var(--gold);">Parks in YEIDA</div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ PRICE TABLE ═══════════ -->
+<section>
+    <div class="s-title"><span class="s-dot dot-gold"></span>Sector-Wise Price Comparison (2025)</div>
+    <div class="table-wrap">
+        <table class="price-table">
+            <thead>
+                <tr>
+                    <th>Location / Sector</th>
+                    <th>Type</th>
+                    <th>2020 Price</th>
+                    <th>2025 Price</th>
+                    <th>Appreciation</th>
+                    <th>CAGR (2-Yr Proj.)</th>
+                    <th>Signal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>YEIDA Sec. 22A / 29-34</strong></td>
+                    <td>Residential Plots</td>
+                    <td>₹8,000/sqm</td>
+                    <td>₹51,000/sqm</td>
+                    <td><span class="badge-up">+536%</span></td>
+                    <td style="color:var(--cyan);font-weight:700">28%</td>
+                    <td><span class="badge-up">Strong Buy</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Sector 150, Noida</strong></td>
+                    <td>Luxury Apartment</td>
+                    <td>₹7,500/sqft</td>
+                    <td>₹14,000/sqft</td>
+                    <td><span class="badge-up">+87%</span></td>
+                    <td style="color:var(--gold);font-weight:700">12%</td>
+                    <td><span class="badge-mid">Watch</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Greater Noida West</strong></td>
+                    <td>2/3 BHK Apartments</td>
+                    <td>₹3,200/sqft</td>
+                    <td>₹5,800/sqft</td>
+                    <td><span class="badge-up">+81%</span></td>
+                    <td style="color:var(--muted);font-weight:700">8%</td>
+                    <td><span class="badge-mid">Hold/Pivot</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Noida Exp. Comm. Shops</strong></td>
+                    <td>Commercial Retail</td>
+                    <td>₹12,000/sqft</td>
+                    <td>₹24,000/sqft</td>
+                    <td><span class="badge-up">+100%</span></td>
+                    <td style="color:var(--cyan);font-weight:700">18%</td>
+                    <td><span class="badge-up">Strong Buy</span></td>
+                </tr>
+                <tr>
+                    <td><strong>YEIDA Industrial Sec. 11–17</strong></td>
+                    <td>Industrial / Logistics</td>
+                    <td>₹6,000/sqm</td>
+                    <td>₹22,000/sqm</td>
+                    <td><span class="badge-up">+267%</span></td>
+                    <td style="color:var(--cyan);font-weight:700">22%</td>
+                    <td><span class="badge-up">Strong Buy</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Sector 137 / 168 Noida</strong></td>
+                    <td>Mid-Seg. Apartment</td>
+                    <td>₹4,500/sqft</td>
+                    <td>₹8,200/sqft</td>
+                    <td><span class="badge-up">+82%</span></td>
+                    <td style="color:var(--muted);font-weight:700">9%</td>
+                    <td><span class="badge-mid">Stable Hold</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- ═══════════ CHARTS ═══════════ -->
+<section id="charts">
+    <div class="s-title"><span class="s-dot dot-pink"></span>Growth Analytics — Noida &amp; YEIDA</div>
+
+    <!-- Row 1 -->
+    <div class="chart-2col" style="margin-bottom:20px;">
+        <div class="card">
+            <div class="chart-title"><span class="chart-dot" style="background:var(--sapphire,#4f8ef7);color:#4f8ef7;"></span>Asset Class Performance: Plots vs. Apartments (Base = 100, 2019)</div>
+            <canvas id="appreciationChart"></canvas>
+        </div>
+        <div class="card">
+            <div class="chart-title"><span class="chart-dot" style="background:var(--pink);color:var(--pink);"></span>Primary Demand Catalysts — Weightage</div>
+            <canvas id="catalystChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="chart-2col" style="margin-bottom:20px;">
+        <div class="card">
+            <div class="chart-title"><span class="chart-dot" style="background:var(--gold);color:var(--gold);"></span>Micro-Market Attractiveness Index</div>
+            <canvas id="radarChart"></canvas>
+        </div>
+        <div class="card">
+            <div class="chart-title"><span class="chart-dot" style="background:var(--purple);color:var(--purple);"></span>24-Month CAGR Forecast by Segment</div>
+            <canvas id="forecastChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Row 3 — New Charts -->
+    <div class="chart-2col">
+        <div class="card">
+            <div class="chart-title"><span class="chart-dot" style="background:var(--green);color:var(--green);"></span>Noida Residential Price Growth (₹/sqft)</div>
+            <canvas id="priceChart"></canvas>
+        </div>
+        <div class="card">
+            <div class="chart-title"><span class="chart-dot" style="background:var(--orange);color:var(--orange);"></span>Rental Yield Comparison — 2025</div>
+            <canvas id="yieldChart"></canvas>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ INFRASTRUCTURE TIMELINE ═══════════ -->
+<section id="timeline">
+    <div class="s-title"><span class="s-dot dot-purple"></span>Infrastructure Timeline — Catalysts Driving Growth</div>
+    <div class="card">
+        <div class="timeline">
+            <div class="tl-item">
+                <div class="tl-dot past"></div>
+                <div class="tl-date">2021–2022</div>
+                <div class="tl-title">YEIDA Plot Scheme Launch &amp; Metro Phase 2 Announcement</div>
+                <div class="tl-desc">YEIDA launched affordable residential plot schemes near Sectors 22A, 17A, 18. Noida Metro Phase 2 (to YEIDA) announced — triggering the first price rally of 60–80%.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-dot past"></div>
+                <div class="tl-date">2023</div>
+                <div class="tl-title">Film City &amp; Data Center Approvals</div>
+                <div class="tl-desc">UP Government formally approved the India International Film City (1,000 acres, YEIDA Sec. 21) and sanctioned 40+ data center parks. Institutional investor interest surged 3×.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-dot now"></div>
+                <div class="tl-date">2024–2025 ← YOU ARE HERE</div>
+                <div class="tl-title">Jewar Airport Construction Phase &amp; Land Lock-In</div>
+                <div class="tl-desc">Runway &amp; terminal construction at full pace. YEIDA plot prices hit ₹51,000/sqm. Last window for pre-airport pricing. Sector 150 luxury launches crossing ₹14k/sqft.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-dot future"></div>
+                <div class="tl-date">2026</div>
+                <div class="tl-title">Jewar International Airport — Phase 1 Commercial Operations</div>
+                <div class="tl-desc">First domestic &amp; international flights commence. Expected to handle 1.2 Cr passengers/year in Phase 1. This is the ultimate price catalyst — 20–35% spike projected within 12 months of operations.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-dot future"></div>
+                <div class="tl-date">2027</div>
+                <div class="tl-title">Film City Phase 1 Opening &amp; Metro Connectivity</div>
+                <div class="tl-desc">India International Film City partial inauguration. Noida Metro Aqua Line extension to Jewar is targeted for completion, creating end-to-end transit-oriented development.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-dot future"></div>
+                <div class="tl-date">2028–2030</div>
+                <div class="tl-title">Full Ecosystem Maturity — YEIDA as NCR's 2nd CBD</div>
+                <div class="tl-desc">Jewar Airport Phase 2 (5 Cr capacity), fully operational Film City, Data Center cluster, and Logistics Hub converge to establish YEIDA as the premier investment corridor of North India.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ INVESTMENT CALCULATOR ═══════════ -->
+<section id="calculator">
+    <div class="s-title"><span class="s-dot dot-cyan"></span>Investment Return Calculator</div>
+    <div class="card">
+        <p style="color:var(--muted);font-size:14px;margin-bottom:22px;">Estimate the future value of your real estate investment based on current market CAGR projections.</p>
+        <div class="calc-grid">
+            <div>
+                <label class="calc-label">Investment Amount (₹)</label>
+                <input class="calc-input" type="number" id="calcInvest" value="5000000" min="100000" step="100000">
+            </div>
+            <div>
+                <label class="calc-label">Segment</label>
+                <select class="calc-select" id="calcSegment">
+                    <option value="28">YEIDA Plots (28% CAGR)</option>
+                    <option value="22">YEIDA Industrial Land (22% CAGR)</option>
+                    <option value="18">Expressway Commercial (18% CAGR)</option>
+                    <option value="12">Sector 150 Luxury (12% CAGR)</option>
+                    <option value="9">Mid-Seg Noida Apt. (9% CAGR)</option>
+                    <option value="8">Noida Extension Apt. (8% CAGR)</option>
+                </select>
+            </div>
+            <div>
+                <label class="calc-label">Hold Period (Years)</label>
+                <input class="calc-input" type="number" id="calcYears" value="3" min="1" max="10">
+            </div>
+            <div class="calc-result-box">
+                <div class="calc-result-label">Projected Value</div>
+                <div class="calc-result-val" id="calcOutput">₹1.64 Cr</div>
+                <div style="margin-top:10px;display:flex;gap:16px;flex-wrap:wrap;">
+                    <div>
+                        <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Total Gain</div>
+                        <div style="font-size:18px;font-weight:800;color:var(--green);" id="calcGain">+₹1.39 Cr</div>
+                    </div>
+                    <div>
+                        <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">ROI</div>
+                        <div style="font-size:18px;font-weight:800;color:var(--gold);" id="calcROI">+104%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="calc-btn" onclick="calculateROI()">📊 Calculate Returns</button>
+        <p style="font-size:11px;color:var(--muted);margin-top:12px;text-align:center;">⚠ Projections are indicative only and based on historical CAGR trends. Consult a RERA-registered advisor before investing.</p>
+    </div>
+</section>
+
+<!-- ═══════════ WHY PEOPLE AI ═══════════ -->
+<section>
+    <div class="s-title"><span class="s-dot dot-gold"></span>Why Investors Trust People AI Advisory</div>
+    <div class="trust-grid" style="margin-bottom:20px;">
+        <div class="trust-card">
+            <div class="trust-icon">🏆</div>
+            <div class="trust-val">500+</div>
+            <div class="trust-lbl">Investors advised across Noida, YEIDA &amp; Greater Noida since 2019</div>
+        </div>
+        <div class="trust-card">
+            <div class="trust-icon">📈</div>
+            <div class="trust-val">₹120 Cr+</div>
+            <div class="trust-lbl">Portfolio value managed &amp; advised under our guidance</div>
+        </div>
+        <div class="trust-card">
+            <div class="trust-icon">🤖</div>
+            <div class="trust-val">AI-First</div>
+            <div class="trust-lbl">Only NCR advisory using AI-driven data models for price forecasting</div>
+        </div>
+        <div class="trust-card">
+            <div class="trust-icon">⚖️</div>
+            <div class="trust-val">100%</div>
+            <div class="trust-lbl">UP RERA compliant — transparent, legally verified transactions only</div>
+        </div>
+        <div class="trust-card">
+            <div class="trust-icon">🔍</div>
+            <div class="trust-val">Title-First</div>
+            <div class="trust-lbl">Every property vetted for clear title before we recommend it to you</div>
+        </div>
+        <div class="trust-card">
+            <div class="trust-icon">📞</div>
+            <div class="trust-val">24hr</div>
+            <div class="trust-lbl">Response guarantee — no lead goes unanswered. Ever.</div>
+        </div>
+    </div>
+    <!-- Differentiator strip -->
+    <div style="background:linear-gradient(135deg,rgba(195,160,70,0.06),rgba(79,142,247,0.03));border:1px solid rgba(195,160,70,0.16);border-radius:14px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;">
+        <div style="flex:1;min-width:220px;">
+            <div style="font-size:16px;font-weight:700;margin-bottom:8px;">Backed by <span style="color:var(--gold);">Sinroy Consulting</span></div>
+            <div style="font-size:13px;color:var(--muted);line-height:1.7;">People AI Real Estate Advisory is a specialist venture of Sinroy Consulting — a trusted name in business intelligence and investment advisory. Our AI research capability combined with on-ground Noida expertise gives you an edge no broker can match.</div>
+        </div>
+        <a href="#contact" style="background:linear-gradient(135deg,var(--gold),#c9a040);color:#000;text-decoration:none;font-weight:800;font-size:14px;padding:14px 28px;border-radius:12px;white-space:nowrap;letter-spacing:0.5px;flex-shrink:0;">
+            Talk to Our Expert →
+        </a>
+    </div>
+</section>
+
+<!-- ═══════════ YEIDA vs OTHER ASSET CLASSES ═══════════ -->
+<section>
+    <div class="s-title"><span class="s-dot dot-cyan"></span>YEIDA Plots vs. Other Investments — Why Real Estate Wins</div>
+    <div class="card">
+        <p style="color:var(--muted);font-size:14px;margin-bottom:20px;">The most common question investors ask: <em style="color:var(--white);">"Why not put this money in stocks, gold, or FD instead?"</em> Here's the data-backed answer.</p>
+        <div class="table-wrap">
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th>Asset Class</th>
+                        <th>5-Year Return (2020–2025)</th>
+                        <th>Inflation Hedge?</th>
+                        <th>Leverage Available?</th>
+                        <th>Rental Income?</th>
+                        <th>Volatility</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="highlight-row">
+                        <td><strong style="color:var(--cyan);">⭐ YEIDA Plots</strong></td>
+                        <td><strong style="color:var(--green);">+536%</strong></td>
+                        <td style="color:var(--green);">✅ Strong</td>
+                        <td style="color:var(--green);">✅ Bank loans available</td>
+                        <td style="color:var(--green);">✅ After construction</td>
+                        <td style="color:var(--green);">Low (Govt. backed)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Noida Apartments</strong></td>
+                        <td><strong style="color:var(--gold);">+81–87%</strong></td>
+                        <td style="color:var(--gold);">✅ Moderate</td>
+                        <td style="color:var(--green);">✅ Home loans</td>
+                        <td style="color:var(--green);">✅ 5–7% yield</td>
+                        <td style="color:var(--gold);">Low–Medium</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Nifty 50 / Equity</strong></td>
+                        <td><strong style="color:var(--gold);">~100%</strong></td>
+                        <td style="color:var(--gold);">✅ Partial</td>
+                        <td style="color:var(--orange);">⚠ Margin risk</td>
+                        <td style="color:var(--muted);">Dividends only</td>
+                        <td style="color:var(--red);">High</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gold</strong></td>
+                        <td><strong style="color:var(--gold);">~80%</strong></td>
+                        <td style="color:var(--green);">✅ Strong</td>
+                        <td style="color:var(--red);">❌ No</td>
+                        <td style="color:var(--red);">❌ No</td>
+                        <td style="color:var(--gold);">Medium</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fixed Deposit</strong></td>
+                        <td><strong style="color:var(--muted);">~35–40%</strong></td>
+                        <td style="color:var(--red);">❌ Below inflation</td>
+                        <td style="color:var(--red);">❌ No</td>
+                        <td style="color:var(--muted);">Interest only</td>
+                        <td style="color:var(--green);">Zero</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Crypto</strong></td>
+                        <td><strong style="color:var(--muted);">Unpredictable</strong></td>
+                        <td style="color:var(--red);">❌ Speculative</td>
+                        <td style="color:var(--orange);">⚠ Exchange only</td>
+                        <td style="color:var(--red);">❌ No</td>
+                        <td style="color:var(--red);">Extreme</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="margin-top:16px;padding:14px 18px;background:rgba(195,160,70,0.05);border-radius:10px;border-left:3px solid var(--gold);font-size:13px;color:var(--muted);line-height:1.7;">
+            <strong style="color:var(--white);">Bottom line:</strong> YEIDA plots delivered <strong style="color:var(--cyan);">5× more</strong> than gold and <strong style="color:var(--cyan);">15× more</strong> than FDs over 5 years — with government-backed land title, bank loan eligibility, and a once-in-a-generation airport catalyst still ahead. The window to enter at pre-airport pricing is narrowing every month.
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ CLIENT TESTIMONIALS ═══════════ -->
+<section>
+    <div class="s-title"><span class="s-dot dot-pink"></span>What Our Investors Say</div>
+    <div class="testimonial-grid">
+        <div class="testi-card">
+            <div class="testi-text">I was sceptical about putting ₹45 Lakhs into a YEIDA plot in 2021. People AI walked me through every data point — airport distance, sector growth, title verification. Today that plot is worth ₹2.1 Crore. The best financial decision I've made.</div>
+            <div class="testi-author">
+                <div class="testi-avatar" style="background:rgba(79,142,247,0.12);color:#4f8ef7;">R</div>
+                <div>
+                    <div class="testi-name">Rajiv M.</div>
+                    <div class="testi-meta">IT Professional, Pune → YEIDA Investor</div>
+                    <span class="testi-return">+367% in 3 years</span>
+                </div>
+            </div>
+        </div>
+        <div class="testi-card">
+            <div class="testi-text">As an NRI, finding a trustworthy advisor in India was my biggest challenge. People AI's AI-backed reports gave me the confidence to invest remotely. The process was completely transparent — legal, banking channel, RERA verified. Zero stress.</div>
+            <div class="testi-author">
+                <div class="testi-avatar" style="background:rgba(230,194,122,0.15);color:var(--gold);">S</div>
+                <div>
+                    <div class="testi-name">Sunita K.</div>
+                    <div class="testi-meta">NRI, Dubai → Sector 150 &amp; YEIDA</div>
+                    <span class="testi-return">2 properties, zero hassle</span>
+                </div>
+            </div>
+        </div>
+        <div class="testi-card">
+            <div class="testi-text">I had a budget of ₹80 Lakhs and wanted to beat the stock market. Their team modelled five different scenarios for me before I chose a commercial plot near the expressway. Now leased at 9% yield and capital appreciation on top. Couldn't be happier.</div>
+            <div class="testi-author">
+                <div class="testi-avatar" style="background:rgba(124,101,196,0.12);color:#7c65c4;">A</div>
+                <div>
+                    <div class="testi-name">Amit D.</div>
+                    <div class="testi-meta">Entrepreneur, Delhi NCR</div>
+                    <span class="testi-return">9% yield + capital gain</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ CONTACT / LEAD FORM ═══════════ -->
+<section id="contact">
+    <div class="s-title"><span class="s-dot dot-gold"></span>Get a Free Expert Consultation</div>
+    <div class="card">
+        <p style="color:var(--muted);font-size:14px;margin-bottom:24px;">
+            Our AI-powered advisory team will analyse your goals and suggest the best investment strategy.
+            Fill in your details and we'll reach out within 24 hours.
+        </p>
+
+        <form id="contactForm" action="https://formspree.io/f/xbdwznwd" method="POST" onsubmit="handleSubmit(event)">
+            <div class="contact-grid">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" name="name" required placeholder="e.g. Rahul Sharma">
+                </div>
+                <div class="form-group">
+                    <label>Mobile Number *</label>
+                    <input type="tel" name="phone" required placeholder="+91 98XXXXXXXX">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" name="email" placeholder="you@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Budget Range</label>
+                    <select name="budget">
+                        <option value="">Select Budget</option>
+                        <option>Under ₹50 Lakh</option>
+                        <option>₹50 Lakh – ₹1 Crore</option>
+                        <option>₹1 Cr – ₹3 Crore</option>
+                        <option>₹3 Cr – ₹10 Crore</option>
+                        <option>Above ₹10 Crore</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Investment Interest</label>
+                    <select name="interest">
+                        <option value="">Select Preference</option>
+                        <option>YEIDA Residential Plots</option>
+                        <option>YEIDA Industrial / Commercial</option>
+                        <option>Sector 150 Luxury Apartments</option>
+                        <option>Noida Extension / Greater Noida</option>
+                        <option>Expressway Commercial Spaces</option>
+                        <option>General Advisory</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Preferred Contact Time</label>
+                    <select name="time">
+                        <option>Anytime</option>
+                        <option>Morning (9 AM – 12 PM)</option>
+                        <option>Afternoon (12 PM – 4 PM)</option>
+                        <option>Evening (4 PM – 8 PM)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group" style="margin-bottom:16px;">
+                <label>Message / Specific Query</label>
+                <textarea name="message" rows="4" placeholder="Tell us about your investment goals, existing portfolio, or specific requirements..."></textarea>
+            </div>
+            <button type="submit" class="form-submit">🚀 Request Free Consultation</button>
+            <p class="form-note">
+                We respect your privacy. No spam, ever. Or reach us directly at
+                <a href="mailto:aipeople11@gmail.com">aipeople11@gmail.com</a> |
+                <a href="https://wa.me/919990947448?text=Hi%2C%20I%20want%20a%20free%20real%20estate%20consultation" target="_blank">WhatsApp</a>
+            </p>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+            ✅ Thank you! We've received your enquiry and will contact you within 24 hours.
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ FAQ ═══════════ -->
+<section>
+    <div class="s-title"><span class="s-dot dot-orange"></span>Frequently Asked Questions</div>
+    <div class="card">
+        <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+                Is YEIDA investment still viable after the 500% appreciation?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-a">
+                Yes — but the nature of returns is changing. The next catalyst (Jewar Airport operations, 2026) will trigger a second wave of appreciation, specifically for commercial and industrial plots near the airport. Residential plots that have already appreciated should be held rather than exited prematurely.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+                What is YEIDA and who governs it?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-a">
+                YEIDA (Yamuna Expressway Industrial Development Authority) is the state authority governing development along the 165-km Yamuna Expressway from Greater Noida to Agra. It is a UP Government body and directly oversees land allocation, scheme launches, and infrastructure for the Jewar Airport region.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+                How safe is buying a YEIDA allotment plot vs. builder plot?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-a">
+                YEIDA allotment plots (government scheme) are considered the safest because title is directly from a government authority, removing builder/developer risk. Builder plots should be thoroughly vetted for RERA registration and clear title. Always verify through UP-RERA portal before any transaction.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+                What is the minimum investment to enter the YEIDA market?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-a">
+                In the resale market, smaller plot sizes (120–200 sqm) in YEIDA sectors are now available between ₹60 Lakh – ₹1.5 Crore depending on proximity to Jewar Airport. New YEIDA schemes (when launched) start from ₹20–40 Lakh for smaller allotments, but demand is extremely high.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+                Should I sell my Noida Extension apartment now?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-a">
+                It depends on your cost of acquisition. If you bought below ₹3,500/sqft, the current ₹5,800/sqft market gives a healthy exit. However, rental yields in Noida Extension (5–6.5%) remain stable for long-term holds. The strategic move is to redeploy capital into YEIDA if you have a shorter investment horizon.
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+    <div class="f-brand">People AI Real Estate Advisory</div>
+    <div style="font-size:12px;color:var(--muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:2px;">Strategic Real Estate Intelligence</div>
+
+    📧 <a href="mailto:aipeople11@gmail.com">aipeople11@gmail.com</a> &nbsp;|&nbsp;
+    <a href="https://wa.me/919990947448?text=Hi%20People%20AI%20Advisory%2C%20I%20would%20like%20a%20free%20consultation" target="_blank">📱 +91 99909 47448</a>
+    <br><br>
+
+    <!-- Address -->
+    <div style="font-size:13px;color:var(--muted);line-height:2;">
+        📍 Nukleus Tower, Plot 29, Sector 142, Noida – 201305, Uttar Pradesh, India
+    </div>
+    <br>
+
+    <!-- Parent Company -->
+    <div style="display:inline-block;background:rgba(195,160,70,0.06);border:1px solid rgba(195,160,70,0.18);border-radius:10px;padding:10px 22px;margin-bottom:18px;">
+        <span style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:2px;display:block;margin-bottom:3px;">A venture of</span>
+        <span style="font-size:16px;font-weight:700;color:var(--gold);font-family:'Playfair Display',serif;">Sinroy Consulting</span>
+        <span style="font-size:11px;color:var(--muted);display:block;margin-top:2px;">Parent Company</span>
+    </div>
+
+    <br>
+    <span style="color:var(--orange);">Confidential &amp; Proprietary.</span>
+    Unauthorized distribution or reproduction of this report is strictly prohibited.<br>
+    All transactions must be executed via banking channels and comply with UP RERA regulations.<br>
+    Clear title verification is mandatory prior to any property transaction.<br><br>
+    &copy; 2026 People AI Real Estate Advisory Company · A Sinroy Consulting Initiative. All rights reserved.
+</footer>
+</main>
+
+<!-- ═══════════ FLOATING WhatsApp BUTTON ═══════════ -->
+<a class="wa-btn"
+   href="https://wa.me/919990947448?text=Hi%20People%20AI%20Advisory%2C%20I%20saw%20your%20Yamuna%2FNoida%20report%20and%20would%20like%20a%20free%20consultation%20%F0%9F%8F%A0"
+   target="_blank"
+   aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+</a>
+<div class="wa-tooltip">💬 Chat with us!</div>
+
+<!-- ═══════════ SCRIPTS ═══════════ -->
+<script>
+// ─── Chart.js global defaults ───
+Chart.defaults.color = '#8a8070';
+Chart.defaults.font.family = 'Inter';
+
+(function() {
+    // ── 1. Asset Performance Line Chart ──
+    const ctx1 = document.getElementById('appreciationChart').getContext('2d');
+    const gPlot = ctx1.createLinearGradient(0, 0, 0, 300);
+    gPlot.addColorStop(0, 'rgba(79,142,247,0.45)');
+    gPlot.addColorStop(1, 'rgba(79,142,247,0)');
+    const gApt = ctx1.createLinearGradient(0, 0, 0, 300);
+    gApt.addColorStop(0, 'rgba(124,101,196,0.35)');
+    gApt.addColorStop(1, 'rgba(124,101,196,0)');
+
+    new Chart(ctx1, {
+        type: 'line',
+        data: {
+            labels: ['2019','2020','2021','2022','2023','2024','2025 (P)','2026 (P)'],
+            datasets: [
+                { label: 'YEIDA Plots Index', data: [100,110,180,280,420,536,630,760],
+                  borderColor:'#4f8ef7', backgroundColor: gPlot, borderWidth:3,
+                  pointBackgroundColor:'#fff', pointBorderColor:'#4f8ef7', pointRadius:4, fill:true, tension:0.4 },
+                { label: 'Noida Apartments Index', data: [100,105,122,148,180,210,235,260],
+                  borderColor:'#7c65c4', backgroundColor: gApt, borderWidth:3,
+                  pointBackgroundColor:'#fff', pointBorderColor:'#7c65c4', pointRadius:4, fill:true, tension:0.4 }
+            ]
+        },
+        options: {
+            responsive:true,
+            plugins:{ legend:{ position:'top', labels:{ color:'#fff', font:{ weight:'bold' } } } },
+            scales:{
+                y:{ grid:{ color:'rgba(255,255,255,0.05)' }, ticks:{ color:'#8a8070' } },
+                x:{ grid:{ color:'rgba(255,255,255,0.05)' }, ticks:{ color:'#8a8070' } }
+            }
+        }
+    });
+
+    // ── 2. Demand Catalysts Doughnut ──
+    new Chart(document.getElementById('catalystChart'), {
+        type: 'doughnut',
+        data: {
+            labels: ['Jewar Airport','Film City','Data Centers','Metro Expansion','Corp. Relocations'],
+            datasets: [{ data:[45,18,15,12,10],
+                backgroundColor:['#c9a84c','#4f8ef7','#7c65c4','#10b981','#d97706'],
+                borderWidth:0, hoverOffset:8 }]
+        },
+        options:{
+            responsive:true, cutout:'72%',
+            plugins:{ legend:{ position:'bottom', labels:{ color:'#fff', padding:16 } } }
+        }
+    });
+
+    // ── 3. Micro-Market Radar ──
+    new Chart(document.getElementById('radarChart'), {
+        type: 'radar',
+        data: {
+            labels:['Capital APPR.','Rental Yield','Infrastructure','Liquidity','Luxury Quotient','Infra Safety'],
+            datasets:[
+                { label:'Sector 150', data:[7,6,8,7,9,8],
+                  backgroundColor:'rgba(230,194,122,0.25)', borderColor:'#c9a84c',
+                  pointBackgroundColor:'#c9a84c', borderWidth:2 },
+                { label:'YEIDA Sectors', data:[10,3,7,9,5,9],
+                  backgroundColor:'rgba(79,142,247,0.18)', borderColor:'#4f8ef7',
+                  pointBackgroundColor:'#4f8ef7', borderWidth:2 },
+                { label:'Noida Extension', data:[5,7,7,8,4,8],
+                  backgroundColor:'rgba(124,101,196,0.15)', borderColor:'#7c65c4',
+                  pointBackgroundColor:'#7c65c4', borderWidth:2 }
+            ]
+        },
+        options:{
+            scales:{ r:{
+                grid:{ color:'rgba(255,255,255,0.08)' },
+                angleLines:{ color:'rgba(255,255,255,0.08)' },
+                pointLabels:{ color:'#fff', font:{ weight:'600', size:11 } },
+                ticks:{ display:false }
+            }}
+        }
+    });
+
+    // ── 4. CAGR Forecast Bar ──
+    new Chart(document.getElementById('forecastChart'), {
+        type: 'bar',
+        data: {
+            labels:['YEIDA Plots','YEIDA Industrial','Exp. Commercial','Sector 150','Noida Mid-Seg','Noida Extension'],
+            datasets:[{
+                label:'Projected CAGR (Next 24 Months)',
+                data:[28,22,18,12,9,8],
+                backgroundColor:['#4f8ef7','#10b981','#7c65c4','#c9a84c','#d97706','#c06070'],
+                borderRadius:8
+            }]
+        },
+        options:{
+            responsive:true, indexAxis:'y',
+            plugins:{ legend:{ display:false } },
+            scales:{
+                x:{ grid:{ color:'rgba(255,255,255,0.05)' }, ticks:{ color:'#8a8070', callback: v => v+'%' } },
+                y:{ grid:{ display:false }, ticks:{ color:'#fff', font:{ weight:'600' } } }
+            }
+        }
+    });
+
+    // ── 5. Price Growth Bar (₹/sqft) ──
+    new Chart(document.getElementById('priceChart'), {
+        type: 'bar',
+        data: {
+            labels:['2019','2020','2021','2022','2023','2024','2025 (P)'],
+            datasets:[
+                { label:'Sector 150 (₹/sqft)', data:[6000,6500,7200,8500,10500,13000,14500],
+                  backgroundColor:'rgba(195,160,70,0.75)', borderRadius:6 },
+                { label:'Noida Extension (₹/sqft)', data:[3200,3400,3700,4100,4700,5400,5900],
+                  backgroundColor:'rgba(124,101,196,0.65)', borderRadius:6 }
+            ]
+        },
+        options:{
+            responsive:true,
+            plugins:{ legend:{ position:'top', labels:{ color:'#fff' } } },
+            scales:{
+                y:{ grid:{ color:'rgba(255,255,255,0.05)' }, ticks:{ color:'#8a8070', callback: v => '₹'+v.toLocaleString() } },
+                x:{ grid:{ display:false }, ticks:{ color:'#8a8070' } }
+            }
+        }
+    });
+
+    // ── 6. Rental Yield Comparison ──
+    new Chart(document.getElementById('yieldChart'), {
+        type: 'doughnut',
+        data: {
+            labels:['Exp. Commercial (8.5%)','YEIDA Industrial (6%)','Sector 150 Luxury (4.5%)','Noida Extension (6.5%)','YEIDA Residential (3%)'],
+            datasets:[{
+                data:[8.5,6,4.5,6.5,3],
+                backgroundColor:['#7c65c4','#10b981','#c9a84c','#4f8ef7','#c06070'],
+                borderWidth:0, hoverOffset:6
+            }]
+        },
+        options:{
+            responsive:true, cutout:'65%',
+            plugins:{ legend:{ position:'bottom', labels:{ color:'#fff', padding:12, font:{ size:11 } } } }
+        }
+    });
+})();
+
+// ─── Investment Calculator ───
+function calculateROI() {
+    const invest = parseFloat(document.getElementById('calcInvest').value) || 5000000;
+    const cagr   = parseFloat(document.getElementById('calcSegment').value) / 100;
+    const years  = parseFloat(document.getElementById('calcYears').value) || 3;
+    const future = invest * Math.pow(1 + cagr, years);
+    const gain   = future - invest;
+    const roi    = ((future - invest) / invest * 100).toFixed(1);
+
+    function fmt(n) {
+        if(n >= 1e7) return '₹' + (n/1e7).toFixed(2) + ' Cr';
+        if(n >= 1e5) return '₹' + (n/1e5).toFixed(2) + ' Lakh';
+        return '₹' + Math.round(n).toLocaleString();
+    }
+    document.getElementById('calcOutput').textContent = fmt(future);
+    document.getElementById('calcGain').textContent   = '+' + fmt(gain);
+    document.getElementById('calcROI').textContent    = '+' + roi + '%';
+}
+// Run on load
+calculateROI();
+
+// Recalculate on input change
+['calcInvest','calcSegment','calcYears'].forEach(id => {
+    document.getElementById(id).addEventListener('input', calculateROI);
+});
+
+// ─── FAQ Accordion ───
+function toggleFaq(el) {
+    const icon = el.querySelector('.faq-icon');
+    const ans  = el.nextElementSibling;
+    const open = ans.classList.contains('open');
+    document.querySelectorAll('.faq-a.open').forEach(a => a.classList.remove('open'));
+    document.querySelectorAll('.faq-icon.open').forEach(i => i.classList.remove('open'));
+    if (!open) { ans.classList.add('open'); icon.classList.add('open'); }
+}
+
+// ─── Contact Form (Formspree xbdwznwd — live) ───
+function handleSubmit(e) {
+    // Form submits natively to Formspree; show success message after a brief delay
+    setTimeout(() => {
+        document.getElementById('contactForm').style.display = 'none';
+        document.getElementById('formSuccess').style.display = 'block';
+    }, 900);
+}
+
+// ─── Jewar Airport Countdown (target: 1 April 2026) ───
+(function() {
+    const target = new Date('2026-04-01T00:00:00').getTime();
+    function tick() {
+        const diff = target - Date.now();
+        if(diff <= 0) {
+            document.getElementById('urgencyBanner').innerHTML =
+                '<div style="font-size:15px;font-weight:700;color:var(--orange);width:100%;text-align:center;">🛫 Jewar Airport is NOW OPERATIONAL — Post-launch price discovery phase has begun!</div>';
+            return;
+        }
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        document.getElementById('cd-days').textContent = String(d).padStart(3,'0');
+        document.getElementById('cd-hrs').textContent  = String(h).padStart(2,'0');
+        document.getElementById('cd-min').textContent  = String(m).padStart(2,'0');
+    }
+    tick(); setInterval(tick, 30000);
+})();
+
+// ─── Active nav highlight on scroll ───
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-link');
+window.addEventListener('scroll', () => {
+    let cur = '';
+    sections.forEach(s => {
+        if(window.scrollY >= s.offsetTop - 90) cur = s.id;
+    });
+    navLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + cur);
+    });
+}, { passive: true });
+</script>
+</body>
+</html>
